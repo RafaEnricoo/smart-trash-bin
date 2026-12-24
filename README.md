@@ -2,9 +2,7 @@
 
 ![Smart Trash Bin, Tempat Sampah Pintar Otomatis](docs/banner.png)
 
-# Smart Trash Bin
-
-### Tempat Sampah Pintar Otomatis
+# Tempat Sampah Pintar Otomatis
 
 **Buang sampah tanpa sentuh. Dekatkan tangan, tutup terbuka. Saat penuh, layar memberi tahu.**
 
@@ -23,18 +21,12 @@
 
 > **English summary.** A touch-free trash bin built with an Arduino Uno. An outer ultrasonic sensor opens the lid when a hand comes within 45 cm, an inner sensor detects when the bin is full, and a 16x2 LCD guides the user. It was a group project for the Digital Engineering and Embedded Systems course at Politeknik Negeri Semarang.
 
-## Daftar isi
+<div align="center">
 
-- [Cara kerja](#cara-kerja)
-- [Komponen](#komponen)
-- [Rangkaian](#rangkaian)
-- [Alur program](#alur-program)
-- [Cara memasang](#cara-memasang)
-- [Menyesuaikan pengaturan](#menyesuaikan-pengaturan)
-- [Foto alat](#foto-alat)
-- [Batasan](#batasan)
-- [Struktur repo](#struktur-repo)
-- [Penyusun](#penyusun)
+[Cara kerja](#cara-kerja) · [Komponen](#komponen) · [Rangkaian](#rangkaian) · [Alur program](#alur-program) · [Cara memasang](#cara-memasang)<br>
+[Menyesuaikan pengaturan](#menyesuaikan-pengaturan) · [Foto alat](#foto-alat) · [Batasan](#batasan) · [Struktur repo](#struktur-repo) · [Penyusun](#penyusun)
+
+</div>
 
 ## Cara kerja
 
