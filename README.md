@@ -1,5 +1,7 @@
 <div align="center">
 
+![Smart Trash Bin, Tempat Sampah Pintar Otomatis](docs/banner.png)
+
 # Smart Trash Bin
 
 ### Tempat Sampah Pintar Otomatis
@@ -140,6 +142,7 @@ smart-trash-bin/
 ├── smart_trash_bin/
 │   └── smart_trash_bin.ino    kode program
 ├── docs/
+│   ├── banner.png
 │   ├── diagram/               diagram blok, rangkaian, status, dan alir (PNG dan SVG)
 │   └── laporan-tempat-sampah-pintar.pdf
 └── media/                     foto, GIF, dan video demo
